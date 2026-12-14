@@ -1,0 +1,6 @@
+{
+  "appId": "com.nk.squaredodge3d",
+  "appName": "Square Dodge 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
